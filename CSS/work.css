@@ -1,0 +1,215 @@
+.upper{
+    display: flex;
+    background-color:  rgb(20, 20, 20);
+    padding: 10px;
+    justify-content: space-between;
+    border-radius: 0px;
+    align-items: center;
+}
+.nav_link a{
+    text-decoration: none;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(245, 245, 242);
+
+}
+.nav_link{
+    display: flex;
+    gap: 20px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    font-size: larger;
+    font-weight: bolder;
+    color: rgb(238, 11, 7);
+}
+.logo a{
+    color: red;
+}
+.parent{
+    position: relative;
+}
+.child {
+    position: absolute;
+    top: 100%;
+    color: rgb(241, 237, 237);
+    background-color: black;
+    display: none;
+    border-radius: 10px;
+}
+
+.child a{
+    color: rgb(238, 235, 235);
+}
+.parent:hover .child{
+    display: flex;
+    flex-direction: column;
+}
+.efootball{
+   text-align: center;
+   padding-bottom: 10px; 
+   font-size: 18px;
+   background-color: blue;
+   margin-top: 0px;
+}
+.efootball  .alink{
+    color: yellow;
+    padding: 1px;
+    font-size: 30px;
+
+/* .nav-link{
+    display: flex;
+    background-color: blue;
+    padding: 5px;
+    border-radius: 5px;
+    align-items: center;*/
+} 
+.nav-link a{
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    
+
+}
+.alink a{
+    
+    width: 100%;
+    height: 100%;
+    color: rgb(255, 255, 0);
+    font-size: 50%;
+    margin-top: -10%;
+   
+    
+   
+    
+}
+.nav-link{
+    display: flex;
+    gap: 10px;
+    margin-left: 30px;
+    margin-right: 30px;
+    justify-content: space-between;
+    border-radius: 50px;
+    cursor: pointer;
+    background-color: rgb(24, 24, 183);
+    margin-right: 25%;
+    margin-top: -2%;
+    padding: 5px;
+    text-align: center;
+
+    
+}
+
+
+.nav-link .messi{
+    color: blue;
+    background-color: yellow;
+    
+}
+.btn{
+    border-radius: 50px;
+    background-color: yellow;
+    width: 100px;
+    height: 50px;
+    
+}
+.pointer a{
+    color: rgb(237, 235, 235);
+    background-color: rgb(229, 14, 139);
+    text-decoration: none;
+    margin-bottom: -50%;
+    border-radius: 50px;
+    font-size: 30px;
+    
+   
+}
+.pointer{
+    text-align: right;
+    margin-right: 15%;
+    margin-bottom: -30px;
+   
+}
+.po:hover{
+    background-color: yellow;
+    transform: scale(1.05);
+    color: blue;
+}
+.aa{
+    position: relative;
+}
+.aaa {
+    position: absolute;
+    top: 100%;
+    color: white;
+    background-color: blue;
+    display: none;
+    gap: 10px;
+    width: 200px;
+    height: 100px;
+
+    /* border-radius: 10px; */
+}
+.aaa a{
+    color: rgb(238, 235, 235);
+    gap: 10px;
+}
+.aa:hover .aaa{
+    display: flex;
+    flex-direction: column;
+}
+.pic img{
+ width: 100%;
+ background-color: blue;   
+}
+.info{
+    text-align: center;
+    color: yellow;
+    background-color: blue;
+    margin-top: -5px;
+    padding: 50px;
+}
+.rose{
+    display: flex;
+    justify-content: space-between;
+
+}
+/* .zzz{
+    background-color: yellow;
+     text-align: center; 
+    padding: 80px;
+    margin-top: -5px;
+    text-align: center;
+    margin-bottom: 20%;
+
+} */
+.slide-list{
+    display: block;
+    background-color: yellow;
+
+
+}
+.latest_title{
+    text-align: center;
+    color: blue;
+    font-size: 30px;
+    margin-top: -5px;
+}
+.inner img{
+    display: inline-block;
+    height: 250px;
+    width: 250px;
+    }
+
+.img1{
+    margin-left: 400px ;
+
+
+    
+}
+.slide-track{
+    width: 100%;
+}
+
+
+
+

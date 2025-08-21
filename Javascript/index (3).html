@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cal.css">
+</head>
+<body>
+
+    <h1>CALCULATOR</h1>
+
+    <div class="display">
+        
+        <input type="text" id="ww"> <br>
+        <div class="raw">
+        <button onclick="displaynumber('7')">7</button>
+        <button onclick="displaynumber('8')">8</button>
+        <button onclick="displaynumber('9')">9</button>
+        <button onclick="displaynumber('+')">+</button>
+    
+            </div>
+        <div class="raw">
+        <button onclick="displaynumber('4')">4</button>
+        <button onclick="displaynumber('5')">5</button>
+        <button onclick="displaynumber('6')">6</button>
+        <button onclick="displaynumber('-')">-</button>
+
+        </div>
+
+        
+        <div class="raw">
+        <button onclick="displaynumber('1')">1</button>
+        <button onclick="displaynumber('2')">2</button>
+        <button onclick="displaynumber('3')">3</button>
+        <button onclick="displaynumber('/')">/</button>
+    
+        </div>
+
+         <div class="raw">
+        <button onclick="clearDisplay()">AC</button>
+        <button onclick="calculatorResult()">=</button>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="cal.js"></script>
+</body>
+</html>

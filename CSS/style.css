@@ -1,0 +1,44 @@
+/* .overflow {
+border: 1px solid;
+width: 200px;
+height: 400px;
+overflow: scroll;
+overflow-y: scroll;
+ white-space: nowrap; 
+
+
+}  */
+
+/* .float_right{
+
+    display: inline-block;
+    float: right;
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    text-align: center;
+    
+
+}
+.float_left{
+
+    float: left;
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    text-align: center;
+    
+
+}
+.clear{
+    clear: both;
+} */
+
+.inline{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(25, 184, 131);
+    text-align: center;
+    display: inline-block;
+}
+
